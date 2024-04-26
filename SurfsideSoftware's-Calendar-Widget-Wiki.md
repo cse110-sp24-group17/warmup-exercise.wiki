@@ -1,9 +1,9 @@
 ## Contents
-1. [Introduction](#Introduction)
-3. [Getting Started](#Getting Started)
-3. [Main Features](#Main Features)
-4. [Upcoming Features](#Upcoming Features)
-5. [Feedback and Support](#Feedback and Support)
+1. [Introduction](#introduction)
+2. [Getting Started](#getting-started)
+3. [Main Features](#main-features)
+4. [Upcoming Features](#upcoming-features)
+5. [Feedback and Support](#feedback-and-support)
 
 ## Introduction:
 > Ryan is a computer science undergraduate student currently studying at UCSD; he is taking 4 classes, works part-time, and aims to consistently exercise, causing him to often have a lot on his mind. This causes Ryan to constantly stress about due dates and assignments creeping up on him, so he wants to be able to store all of his assignments and exam dates in an easily accessible calendar that can be interacted with to see his schedule for a certain day. Can anyone help him out?
